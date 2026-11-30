@@ -32,7 +32,7 @@ Inventory Auditor - Conducts periodic inventory  checks, inputs physical counts 
 
 ## 8. Team Members and Roles
 * *Sion Luis E. Berana* – Lead Programmer
-* *Martha S. Gutierrez* – Documentation
+* *Martha Beatriz S. Gutierrez* – Documentation
 * *Allianna H. Lucero* – System and Design Leader
 * *Darick Gaile A. Pascua* – Project Leader/ Lead programmer
 
@@ -68,6 +68,6 @@ Inventory Auditor - Conducts periodic inventory  checks, inputs physical counts 
 
 ## 14. Project Contributors
 * Sion Luis E. Berana
-* Martha S. Gutierrez
+* Martha Beatriz S. Gutierrez
 * Allianna H. Lucero
 * Darick Gaile A. Pascua
